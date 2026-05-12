@@ -1,0 +1,14 @@
+C:\Users\krist\OneDrive\Dokumenti\Programmesana KB\1.uzd_Delegates\1.uzd_Delegates\bin\Debug\net8.0\1.uzd_Delegates.exe
+C:\Users\krist\OneDrive\Dokumenti\Programmesana KB\1.uzd_Delegates\1.uzd_Delegates\bin\Debug\net8.0\1.uzd_Delegates.deps.json
+C:\Users\krist\OneDrive\Dokumenti\Programmesana KB\1.uzd_Delegates\1.uzd_Delegates\bin\Debug\net8.0\1.uzd_Delegates.runtimeconfig.json
+C:\Users\krist\OneDrive\Dokumenti\Programmesana KB\1.uzd_Delegates\1.uzd_Delegates\bin\Debug\net8.0\1.uzd_Delegates.dll
+C:\Users\krist\OneDrive\Dokumenti\Programmesana KB\1.uzd_Delegates\1.uzd_Delegates\bin\Debug\net8.0\1.uzd_Delegates.pdb
+C:\Users\krist\OneDrive\Dokumenti\Programmesana KB\1.uzd_Delegates\1.uzd_Delegates\obj\Debug\net8.0\1.uzd_Delegates.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\krist\OneDrive\Dokumenti\Programmesana KB\1.uzd_Delegates\1.uzd_Delegates\obj\Debug\net8.0\1.uzd_Delegates.AssemblyInfoInputs.cache
+C:\Users\krist\OneDrive\Dokumenti\Programmesana KB\1.uzd_Delegates\1.uzd_Delegates\obj\Debug\net8.0\1.uzd_Delegates.AssemblyInfo.cs
+C:\Users\krist\OneDrive\Dokumenti\Programmesana KB\1.uzd_Delegates\1.uzd_Delegates\obj\Debug\net8.0\1.uzd_Delegates.csproj.CoreCompileInputs.cache
+C:\Users\krist\OneDrive\Dokumenti\Programmesana KB\1.uzd_Delegates\1.uzd_Delegates\obj\Debug\net8.0\1.uzd_Delegates.dll
+C:\Users\krist\OneDrive\Dokumenti\Programmesana KB\1.uzd_Delegates\1.uzd_Delegates\obj\Debug\net8.0\refint\1.uzd_Delegates.dll
+C:\Users\krist\OneDrive\Dokumenti\Programmesana KB\1.uzd_Delegates\1.uzd_Delegates\obj\Debug\net8.0\1.uzd_Delegates.pdb
+C:\Users\krist\OneDrive\Dokumenti\Programmesana KB\1.uzd_Delegates\1.uzd_Delegates\obj\Debug\net8.0\1.uzd_Delegates.genruntimeconfig.cache
+C:\Users\krist\OneDrive\Dokumenti\Programmesana KB\1.uzd_Delegates\1.uzd_Delegates\obj\Debug\net8.0\ref\1.uzd_Delegates.dll
